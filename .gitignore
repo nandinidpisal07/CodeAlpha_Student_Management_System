@@ -1,0 +1,13 @@
+*.exe
+*.o
+*.obj
+*.out
+
+.vscode/
+
+*.log
+
+Thumbs.db
+Desktop.ini
+students.dat
+temp.dat
